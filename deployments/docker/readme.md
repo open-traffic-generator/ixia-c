@@ -19,7 +19,7 @@
             --name=keng-controller                              \
             --publish 0.0.0.0:8443:8443                         \
             --publish 0.0.0.0:40051:40051                       \
-            ghcr.io/open-traffic-generator/keng-controller:1.65.0-1                              \
+            ghcr.io/open-traffic-generator/keng-controller:1.69.0-3                              \
             --accept-eula                                       \
             --trace                                             \
             --disable-app-usage-reporter
