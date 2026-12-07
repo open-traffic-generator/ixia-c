@@ -4,7 +4,7 @@ snappi: 1.69.0
 gosnappi: 1.69.0
 keng-controller: 1.69.0-3
 ixia-c-traffic-engine: 1.8.0.921
-ixia-c-protocol-engine: 1.00.0.545
+ixia-c-protocol-engine: 1.00.0.551
 otg-gnmi-server: 1.69.0
 keng-operator: 0.4.4
 keng-layer23-hw-server: 1.69.0-2

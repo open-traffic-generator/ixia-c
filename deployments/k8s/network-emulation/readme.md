@@ -69,7 +69,7 @@ To achieve this, we'll be using [Meshnet CNI](https://github.com/networkop/meshn
     # download ixia-c images
     docker pull ghcr.io/open-traffic-generator/keng-controller:1.69.0-3
     docker pull ghcr.io/open-traffic-generator/ixia-c-traffic-engine:1.8.0.921
-    docker pull ghcr.io/open-traffic-generator/ixia-c-protocol-engine:1.00.0.545
+    docker pull ghcr.io/open-traffic-generator/ixia-c-protocol-engine:1.00.0.551
 
     # download DUT image
     docker pull ubuntu:22.04
@@ -82,7 +82,7 @@ To achieve this, we'll be using [Meshnet CNI](https://github.com/networkop/meshn
     # push images to nodes
     kind load docker-image ghcr.io/open-traffic-generator/keng-controller:1.69.0-3
     kind load docker-image ghcr.io/open-traffic-generator/ixia-c-traffic-engine:1.8.0.921
-    kind load docker-image ghcr.io/open-traffic-generator/ixia-c-protocol-engine:1.00.0.545
+    kind load docker-image ghcr.io/open-traffic-generator/ixia-c-protocol-engine:1.00.0.551
     kind load docker-image ubuntu:22.04
     kind load docker-image networkop/meshnet:latest
     kind load docker-image networkop/init-wait:latest
