@@ -1,5 +1,9 @@
 # News
 
+* **7th December, 2026**: Ixia-c version 1.69.0 (build 3) released.  This conforms to **[v1.69.0](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/open-traffic-generator/models/v1.69.0/artifacts/openapi.yaml)** of the Open Traffic Generator Models specification.
+
+ * This build includes new features and bug fixes. [Read more](releases.md)
+
 * **23rd November, 2026**: Ixia-c version 1.65.0 (build 1) released.  This conforms to **[v1.65.0](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/open-traffic-generator/models/v1.65.0/artifacts/openapi.yaml)** of the Open Traffic Generator Models specification.
 
  * This build includes new features and bug fixes. [Read more](releases.md)
