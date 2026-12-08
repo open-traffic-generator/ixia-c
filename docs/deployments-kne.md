@@ -40,7 +40,7 @@ Following are the recommended resources for a basic use-case.
 * Ixia Operator defines CRD for Ixia network device (IxiaTG) and can be used to build up different network topologies with network devices from other vendors. Network interconnects between the topology nodes can be setup with various container network interface (CNI) plugins for Kubernetes for attaching multiple network interfaces to the nodes.
 
   ```sh
-    kubectl apply -f https://github.com/open-traffic-generator/keng-operator/releases/download/v0.3.5/ixiatg-operator.yaml
+    kubectl apply -f https://github.com/open-traffic-generator/keng-operator/releases/download/v0.4.4/ixiatg-operator.yaml
   ```
 
 ## Apply configmap
