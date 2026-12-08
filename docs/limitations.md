@@ -47,4 +47,4 @@ The following limits were documented for earlier releases and are not covered by
 * Size of the packet must be greater than or equal to 64 bytes.
 * A maximum of `4` increment, decrement and values patterns are supported per flow.
 * A maximum of `500K` list entries are supported per list pattern, per flow.
-* A maximum of `256 flows` for a given tx-rx port pair is supported.
+* A maximum of `4096 flows` per port is supported.
