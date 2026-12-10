@@ -100,28 +100,36 @@ curl -skL https://localhost:8443/monitor/metrics -H "Content-Type: application/j
 ### Key Features
 
 * High Performance
-  * Run on servers or Keysight hardware (commercial version only)
-  * Generate kbps to Tbps of traffic using same script
+  * Run on servers (x86_64 and native ARM64 images) or Keysight hardware (commercial version only)
+  * Generate kbps to Tbps of traffic using same script, with port speeds up to 800 Gbps
   * 10Gbps @ 64 byte frame size using one Xeon class core (commercial version only)
   * Built using [DPDK](https://www.dpdk.org)
-* Fast REST API for automation
+* Fast REST and gRPC (streaming) API for automation
   * Easily integrate with test frameworks like [pytest](https://www.pytest.org)
   * Easily integrate into CI/CD pipelines with Jenkins, GitHub, GitLab
-* Up to 256 flows per port.  Each Flow supports:
-  * Packet Templates for Ethernet, VLAN, VXLAN, GTPv1, GTPv2, IPv4, IPv6, ICMP, ICMPv6, GRE, UDP, & TCP.  More protocols are on the way.
+  * gNMI interface ([otg-gnmi-server](https://github.com/orgs/open-traffic-generator/packages/container/package/otg-gnmi-server)) for port, flow, and protocol (BGP/BGP+, ISIS, LLDP, ...) metrics and states, including batched requests
+  * Deploy with Docker Compose, Containerlab or Kubernetes ([KNE](https://github.com/openconfig/kne) and keng-operator)
+* Up to 4096 flows per port.  Each Flow supports:
+  * Packet Templates for Ethernet, VLAN, MPLS, VXLAN, GTPv1, GTPv2, GRE, GUE, MPLS over UDP, IPv4 (including options), IPv6 (including extension headers and IPv6 SR routing header), ICMP, ICMPv6, LACP, UDP, & TCP.  Additional headers such as IGMPv2/v3 and CFM (CCM, LBM/LBR, DMM/DMR, SLM/SLR, EXM/EXR) are available on Keysight hardware (commercial version only).  More protocols are on the way.
   * Ability to use tools like Scapy to add headers for unsupported protocols.
   * Manipulation of any field in the packet headers
   * Patterns to modify common packet header fields to generate millions of unique packets
-  * Ability to track flows based on common packet header fields
-  * Configurable frame size
-  * Rate specification in pps (packets per second) or % line-rate
-  * Ability to send bursts
+  * Ability to track flows (ingress and egress) based on common packet header fields
+  * Configurable frame size and rate (pps or % line-rate), both modifiable on the fly
+  * Ability to send bursts, and to start/stop or add/delete individual flows without restarting protocols
+  * Flows over emulated device endpoints (DHCPv4/v6, BGP L3VPN, MACsec) and LAG
+* Protocol Emulation
+  * Interfaces with IPv4/v6, VLAN, LAG, LACP, LLDP, and DHCPv4/v6 client/server
+  * BGP/BGP+ with route advertisement/withdrawal, labeled unicast, L3VPN (v4/v6), extended communities, BMP, and learned-information retrieval
+  * ISIS (including simulated topologies, Segment Routing and Graceful Restart), OSPFv2/OSPFv3 (including Segment Routing), and RSVP-TE
+  * MACsec with MKA and static key (Keysight hardware, commercial version only)
 * Statistics
-  * Per-port and per-flow
+  * Per-port and per-flow, including data-integrity and packet loss duration
+  * Flow rates in bps and L1 bps
   * One way latency measurements (min, max, average) on a per flow basis
 * Capture
-  * Packets with filters
-  * Write to PCAP or redirect to tcpdump
+  * Packets with filters, on one or multiple ports
+  * Write to PCAP or PCAPNG, or redirect to tcpdump
 
 ## Copyright notice
 

@@ -11,6 +11,7 @@
 |  Learned Routes Retrieval | Y  | Y  | Y  |  Y |   |
 |  Extended Community  |  Y |  Y | Y  | Y  |   |
 |  Graceful Restart (Helper and Restarting) | Y | Y  | Y  |  Y |   |
+|  L3VPN (v4/v6 VPN routes, learned VPN routes retrieval) | Y  | Y  | N  | Y  | L3VPN dataplane is not supported on UHD400T. gNMI `get_states` for L3VPN routes is supported on all platforms.  |
 | <span style="color: grey;">**Static LAG**</span>   | Y  | Y  | Y  |  N |   |
 | <span style="color: grey;">**LAG with LACP**</span>  | Y  | Y  | Y  |  N |   |
 | Protocols/Data over LAG with traffic switch   | Y  |  Y |  N |  N |   |
@@ -48,6 +49,9 @@
 |  PPP |  Y |  Y |  Y | N  |   |
 |   GRE| Y  | Y  | Y  |  N |   |
 |IGMPv1   | Y  | Y  | Y  | N  |   |
+|IGMPv2   | Y  | N  | Y  | N  |   |
+|IGMPv3 (Membership Query)  | Y  | N  | Y  | N  |   |
+|CFM (Y.1731 OAM)  | Y  | N  | Y  | N  | Includes opcodes `dmm`, `dmr`, `exm`, `exr`, `slm` and `slr`.  |
 |  ICMP | Y  | Y  |  Y |N   |   |
 |  ICMPv6 |  Y | Y  | Y  | N  |   |
 | ETHERNETPAUSE  | Y  | Y  |  Y |  N |   |

@@ -53,7 +53,7 @@ cd conformance
 ### 3. Optionally, run test using [curl](https://curl.se/)
 
 We can also pass equivalent **JSON configuration** directly to **controller**, just by using **curl**.
-The description of each node in the configuration is detailed in self-updating  [online documentation](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/open-traffic-generator/models/v0.13.0/artifacts/openapi.yaml).
+The description of each node in the configuration is detailed in self-updating  [online documentation](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/open-traffic-generator/models/v1.69.0/artifacts/openapi.yaml).
 
 
 ```bash
