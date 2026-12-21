@@ -6,7 +6,7 @@ keng-controller: 1.73.0-12
 ixia-c-traffic-engine: 1.8.0.921
 ixia-c-protocol-engine: 1.00.0.556
 otg-gnmi-server: 1.73.4
-keng-operator: 0.4.4
+keng-operator: 0.4.5
 keng-layer23-hw-server: 1.73.0-6
 keng-app-usage-reporter: 0.0.1-52
 ixia-c-one: 1.73.0-12
