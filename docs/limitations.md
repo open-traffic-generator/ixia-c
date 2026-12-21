@@ -1,6 +1,6 @@
 # Limitations
 
-This page lists the known limitations and issues of the latest release (**v1.69.0-3**). It is compiled from the [release notes](releases.md); please refer to them for details and for the release in which each item was introduced or fixed. Items are marked by the platform they apply to:
+This page lists the known limitations and issues of the latest release (**v1.73.0-12**). It is compiled from the [release notes](releases.md); please refer to them for details and for the release in which each item was introduced or fixed. Items are marked by the platform they apply to:
 
 * **Ixia-C**: Ixia-c software traffic and protocol engines.
 * **Ixia Chassis & Appliances**: Novus and AresOne, using `keng-layer23-hw-server`.
