@@ -24,7 +24,7 @@
 
 * <b><i>Keng-Controller & OTG-gNMI-Server</i></b>: The docker base image is upgraded to `debian:13.8-slim`.
 
-* <b><i>Ixia Chassis & Appliances(Novus, AresOne)</i></b>:: Support is now added for IxOS `26.6` on chassis.
+* <b><i>Ixia Chassis & Appliances(Novus, AresOne)</i></b>: Support is now added for IxOS `26.6` on chassis.
 
 * <b><i>Ixia Chassis & Appliances(Novus, AresOne)</i></b>: Support added for Label Distribution Protocol emulation for IPv4. [details](https://github.com/open-traffic-generator/models/pull/497)
     ```go
